@@ -274,7 +274,7 @@ services:
   # and listens only on the server's 127.0.0.1. Access via SSH tunnel:
   #   ssh -L 8083:localhost:8083 deploy@<SSH_HOST>  ->  http://localhost:8083 (server: postgis)
   adminer:
-    image: adminer:6.3.0
+    image: adminer:6.3.1
     profiles: ["tools"]
     restart: unless-stopped
     command: php -S 0.0.0.0:8080 -t /var/www/html
